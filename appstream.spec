@@ -41,7 +41,7 @@ BuildRequires:	docbook-style-xsl-ns
 BuildRequires:	pkgconfig(gio-2.0)
 BuildRequires:	pkgconfig(libcurl)
 BuildRequires:	pkgconfig(libxml-2.0)
-BuildRequires:	pkgconfig(xmlb) >= 0.3.6
+BuildRequires:	pkgconfig(xmlb) >= 0.3.14
 BuildRequires:	pkgconfig(packagekit-glib2)
 BuildRequires:	pkgconfig(libfyaml)
 BuildRequires:	pkgconfig(vapigen)
