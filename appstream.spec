@@ -26,11 +26,11 @@
 Summary:	Utilities to generate, maintain and access the AppStream Xapian database
 Name:		appstream
 Version:	1.2.3
-Release:	1
+Release:	2
 # lib LGPLv2.1+, tools GPLv2+
 License:	GPLv2+ and LGPLv2.1+
 Group:		System/Configuration/Packaging
-Url:		https://www.freedesktop.org/wiki/Distributions/AppStream/Software
+Url:		https://github.com/ximion/appstream
 Source0:	https://www.freedesktop.org/software/appstream/releases/%{oname}-%{version}.tar.xz
 BuildRequires:	meson
 BuildRequires:	intltool
